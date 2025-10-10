@@ -1,9 +1,17 @@
+## Orca's KimetsunoYaiba Mod analysis
+
 [KnY Potion Effects Reference](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/KnY-Potion-Effects.md)
+
 [Breathing Forms Analysis](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/KnY-Breathing-Forms.md)
+
 [KnY Combat System](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/KnY_Sword_Combat.md)
 
 [Addon Development Guide](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/DEMONSLAYER_ADDON_GUIDE.md)
 
+## Custom Breathing Forms
+
 [Ice Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/ICE_FORMS.md)
+
 [Frost Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/FROST_FORMS.md)
+
 [Alcohol Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/ALCOHOL_FORMS.md)
