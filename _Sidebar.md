@@ -6,6 +6,8 @@
 
 [Known Bugs](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Known-Bugs)
 
+[I want glowing particles](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/I-want-glowing-particles)
+
 ## Custom Breathing Forms
 
 [Ice Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/ICE_FORMS.md)
