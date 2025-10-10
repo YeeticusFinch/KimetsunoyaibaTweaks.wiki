@@ -1,3 +1,9 @@
+## KimetsunoYaiba Tweaks and Additions
+
+[Home](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki)
+
+[Planned Features](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Planned-Features)
+
 ## Orca's KimetsunoYaiba Mod analysis
 
 [KnY Potion Effects Reference](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/KnY-Potion-Effects.md)
