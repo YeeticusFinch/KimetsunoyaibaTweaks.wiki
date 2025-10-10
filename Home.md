@@ -21,6 +21,19 @@ When you are not holding your sword, the last sword that you held will be on you
   - The config can also edit the display position of swords (modifying the translations, rotations, and scalings)
 
 
+### Breathing Style Cycling
+
+Press `R` to cycle forward through the breathing forms
+Press `Shift + R` to cycle backward through the breathing forms
+
+Your currently-selected breathing form will be displayed in the corner of your screen
+- You can configure this to display in any corner, or under your crosshair
+- You can also configure the mod to suppress the chat, that way it won't spam your chat when you swap breathing forms
+
+<img width="253" height="142" alt="image" src="https://github.com/user-attachments/assets/9941f170-9067-4675-a888-2112467fda6d" />
+
+
+
 ### Kasugai Crow modifications
 <img width="381" height="217" alt="Crow flying through th sky" src="https://github.com/user-attachments/assets/57d0274f-d222-4c05-8ca1-1e7449381d23" />
 
