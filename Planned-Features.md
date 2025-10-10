@@ -73,3 +73,7 @@ There should be a message saying “you didn’t fight the lower moon alone ther
 Add a skill tree for selecting new breathing forms when you level up as a Demon Slayer
 
 That way you won't automatically unlock all the breathing forms when you first get your Nichirin Sword.
+
+## Infinity Castle
+
+There should be a way of entering and exiting the infinity castle dimension without using cheats
