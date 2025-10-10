@@ -67,6 +67,9 @@ Add more titles for other kinds of Hashiras
 
 This one is a bit of a stretch, I don't know if I will add it
 
+Suggestion: 
+There should be a message saying “you didn’t fight the lower moon alone therefore you will not rank up” _withholds achievement with extreme prejudice_
+
 Add a skill tree for selecting new breathing forms when you level up as a Demon Slayer
 
 That way you won't automatically unlock all the breathing forms when you first get your Nichirin Sword.
