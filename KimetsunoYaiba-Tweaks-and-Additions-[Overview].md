@@ -1,0 +1,82 @@
+# KimetsunoYaiba Tweaks and Additions mod
+
+Welcome to the KimetsunoyaibaTweaks wiki!
+
+## Project Overview
+
+Minecraft Forge 1.20.1 mod that enables synchronized player animations in multiplayer, featuring a breathing technique system for custom nichirin swords.
+
+- **Mod ID**: `kimetsunoyaibamultiplayer`  (I might change this)
+- **Minecraft**: 1.20.1 | **Forge**: 47.4.0 | **Java**: 17
+
+## Features
+
+### Sword Displays
+<img width="486" height="470" alt="Sword on the hip" src="https://github.com/user-attachments/assets/6332667f-5624-4776-af78-43f3a962c63a" />
+<img width="427" height="470" alt="Swords on the back" src="https://github.com/user-attachments/assets/ba0a58a4-5afc-4dd2-ba2a-055fcb60d0bf" />
+
+When you are not holding your sword, the last sword that you held will be on your hip (provided that it is still in your inventory)
+- You can have up to two swords on your hips (one on each side)
+- There is a config to place the sword on your back instead (in the sword_display.toml config, the `position` can be set to `HIP` or `BACK`)
+  - The config can also edit the display position of swords (modifying the translations, rotations, and scalings)
+
+
+### Kasugai Crow modifications
+<img width="381" height="217" alt="Crow flying through th sky" src="https://github.com/user-attachments/assets/57d0274f-d222-4c05-8ca1-1e7449381d23" />
+
+- The Kasugai Crow now has a new model (it uses a geckolib model now) with some new animations
+- Tamed crows are much harder to kill
+  - When a tamed crow is about to take damage, the damage will be cancelled and the crow will start flying
+  - The crow will fly in a circular path 20-ish blocks above its owner (configurable)
+  - A tamed crow can only take damage while it is flying
+  - A flying crow will descend back down to the ground after 30 seconds of not taking damage (also configurable)
+
+<img width="256" height="137" alt="Crow waypoints" src="https://github.com/user-attachments/assets/2c1460d7-72aa-492e-8379-4a74d4584f0c" />
+
+- When you right click a crow, it will show a visual waypoint, along with an arrow pointing towards it
+
+
+### Multiplayer Animation Sync
+
+<img width="253" height="133" alt="Screenshot 2025-09-22 131837" src="https://github.com/user-attachments/assets/dacacf1b-dcaa-4350-b2df-2fedca02cc24" />
+<img width="253" height="133" alt="Screenshot 2025-09-22 131928" src="https://github.com/user-attachments/assets/daad1dd4-e3d3-4dea-9be5-73c6a8e1d70a" />
+
+Orca's KimetsunoYaiba mod has a bug where player animations don't show in multiplayer. So when you swing your sword or use a breathing technique, other players won't see your animations.
+
+I have fixed that! This was actually the original purpose of this mod, every other feature you see here is just scope creep. 
+
+- This mod checks for animations playing on the client
+- When it detects an animation on the client, it will send out a network packet
+- The server will relay that same packet to the rest of the clients on the server
+- Clients that receive this packet will use the mob-player-animator mod to apply that animatoin on other players
+
+
+### New Breathing Techniques
+
+#### Ice Breathing
+
+#### Frost Breathing
+
+
+
+## Dependencies
+
+This is a list of dependencies required for this add-on mod to work to it's full effect, all of these dependencies are also required for the KimetsunoYaiba mod, so this add-on doesn't require any additional dependencies.
+
+- [KimetsunoYaiba](https://modrinth.com/mod/orca-kimetsu-no-yaiba)
+- [playeranimator](https://modrinth.com/mod/playeranimator)
+- [mobplayeranimator](https://modrinth.com/mod/mob-player-animator)
+- [geckolib](https://modrinth.com/mod/geckolib)
+- All dependencies exclude log4j (see `build.gradle`)
+
+## Additional Mod Support
+
+This mod provides optional support for other mods, here is a list of mods that I have added optional support for:
+
+- [ShoulderSurfingReloaded](https://modrinth.com/mod/shoulder-surfing-reloaded)
+
+
+## Test Commands
+
+- `/testanim` - Server-side animation sync test (plays the provided animation on all players)
+- `/testanimc` - Client-side animation test (local playback + server sync)
