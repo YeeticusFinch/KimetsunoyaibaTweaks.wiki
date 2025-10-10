@@ -56,6 +56,15 @@ Dying as a Demon
 - When you die as a demon, it should drop the amount of blood you consumed
 - If you have keep inventory on, then you should keep all your demon power (ie. dying as a demon with keep inventory shouldn't reset your demon progress)
 
+Demon King System
+- When a player becomes demon king, then the muzan's blood item should be named after that player instead
+- There should be certain perks
+  - Summoning demon raids
+  - Traveling to and from the infinity castle at will
+  - Converting human entities into demons (players, villagers, demon slayers...)
+    - Demonic versions of demon slayers???
+  - Granting blood (in theory the demon king is the source of the blood, right?)
+
 ## Hashira Titles
 
 Add more titles for other kinds of Hashiras
@@ -76,4 +85,7 @@ That way you won't automatically unlock all the breathing forms when you first g
 
 ## Infinity Castle
 
-There should be a way of entering and exiting the infinity castle dimension without using cheats
+There should be a way of entering and exiting the infinity castle dimension without using cheats.
+
+Perhaps I can add to the quest system, and add a crow quest that will take you to the infinity castle. Or perhaps Muzan can summon demon players to the infinity castle to give them orders (especially if they have a kizuki rank). Also, it would be cool if there was a blood demon art that could open portals to the infinity castle. Or perhaps if the player becomes a demon king, they can travel to and from the infinity castle at will.
+
