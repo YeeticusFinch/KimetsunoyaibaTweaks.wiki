@@ -93,6 +93,7 @@ This is a list of dependencies required for this add-on mod to work to it's full
 - [mobplayeranimator](https://modrinth.com/mod/mob-player-animator)
 - [geckolib](https://modrinth.com/mod/geckolib)
 - All dependencies exclude log4j (see `build.gradle`)
+  - (The log4j stuff clashes with fabric mods through Connector, and I like my fabric mods)
 
 ## Additional Mod Support
 
