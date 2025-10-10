@@ -2,6 +2,7 @@
 
 ## More Breathing Forms
 
+- Stone Breathing Sword (maybe using Slyrien's stone breathing)
 - Alcohol Breathing
 - Forest Breathing
 - Breathing styles and blood demon arts from the Hashira Swap AU (or something similar)
