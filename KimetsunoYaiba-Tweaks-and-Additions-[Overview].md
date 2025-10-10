@@ -12,8 +12,8 @@ Minecraft Forge 1.20.1 mod that enables synchronized player animations in multip
 ## Features
 
 ### Sword Displays
-<img width="486" height="470" alt="Sword on the hip" src="https://github.com/user-attachments/assets/6332667f-5624-4776-af78-43f3a962c63a" />
-<img width="427" height="470" alt="Swords on the back" src="https://github.com/user-attachments/assets/ba0a58a4-5afc-4dd2-ba2a-055fcb60d0bf" />
+<img width="243" height="235" alt="Sword on the hip" src="https://github.com/user-attachments/assets/6332667f-5624-4776-af78-43f3a962c63a" />
+<img width="213" height="235" alt="Swords on the back" src="https://github.com/user-attachments/assets/ba0a58a4-5afc-4dd2-ba2a-055fcb60d0bf" />
 
 When you are not holding your sword, the last sword that you held will be on your hip (provided that it is still in your inventory)
 - You can have up to two swords on your hips (one on each side)
