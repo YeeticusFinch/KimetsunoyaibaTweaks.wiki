@@ -36,7 +36,7 @@ Your currently-selected breathing form will be displayed in the corner of your s
 - You can configure this to display in any corner, or under your crosshair
 - You can also configure the mod to suppress the chat, that way it won't spam your chat when you swap breathing forms
 
-<img width="1212" height="509" alt="image" src="https://github.com/user-attachments/assets/830df09c-5480-4df9-bf67-cd7812824528" />
+<img width="800" height="509" alt="image" src="https://github.com/user-attachments/assets/830df09c-5480-4df9-bf67-cd7812824528" />
 
 
 
@@ -75,6 +75,12 @@ I have fixed that! This was actually the original purpose of this mod, every oth
 #### Ice Breathing
 
 #### Frost Breathing
+
+Frost Hashira's 7th form of frost breathing turns your sword golden
+
+<img width="344" height="280" alt="Frost Breathing 7th Form's Golden Sword" src="https://github.com/user-attachments/assets/93b48232-1e0e-4aad-b0ea-47302779c677" />
+<img width="400" height="280" alt="2025-10-10_13 07 45" src="https://github.com/user-attachments/assets/f677aaa8-8059-435c-b1cb-8b72d8d866f5" />
+
 
 
 
