@@ -30,7 +30,7 @@ Your currently-selected breathing form will be displayed in the corner of your s
 - You can configure this to display in any corner, or under your crosshair
 - You can also configure the mod to suppress the chat, that way it won't spam your chat when you swap breathing forms
 
-<img width="253" height="142" alt="image" src="https://github.com/user-attachments/assets/9941f170-9067-4675-a888-2112467fda6d" />
+<img width="600" height="284" alt="image" src="https://github.com/user-attachments/assets/9941f170-9067-4675-a888-2112467fda6d" />
 
 
 
