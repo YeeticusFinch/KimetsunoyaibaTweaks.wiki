@@ -4,6 +4,8 @@
 
 [Planned Features](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Planned-Features)
 
+[Known Bugs](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Known-Bugs)
+
 ## Custom Breathing Forms
 
 [Ice Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/ICE_FORMS.md)
