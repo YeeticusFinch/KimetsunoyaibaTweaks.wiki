@@ -1,1 +1,1 @@
-Custom sidebar
+[KnY Potion Effects Reference](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/KnY-Potion-Effects.md)
