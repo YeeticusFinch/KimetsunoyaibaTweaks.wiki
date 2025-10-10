@@ -5,6 +5,9 @@
 - Alcohol Breathing
 - Forest Breathing
 - Breathing styles and blood demon arts from the Hashira Swap AU (or something similar)
+  - Impact Breathing (Akaza)
+  - Shadow Breathing
+  - ...
 
 ## Biome Fixes
 
