@@ -81,6 +81,21 @@ Frost Hashira's 7th form of frost breathing turns your sword golden
 <img width="344" height="280" alt="Frost Breathing 7th Form's Golden Sword" src="https://github.com/user-attachments/assets/93b48232-1e0e-4aad-b0ea-47302779c677" />
 <img width="400" height="280" alt="2025-10-10_13 07 45" src="https://github.com/user-attachments/assets/f677aaa8-8059-435c-b1cb-8b72d8d866f5" />
 
+### Biome Spawning Fixes
+
+I have fixed the issue where some of the biomes aren't spawning in 1.20.1
+
+Here is Mt. Yoko (the mountain with the ores):
+
+<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/6e093cf6-af30-4c7d-8fc4-47d99cdb3d3c" />
+
+Here is Mt. Sagiri (the mountain that Tanjiro and Urokodaki are from):
+
+<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/5de21b6f-5b71-42c3-8c00-41365c7e0071" />
+
+Here is Mt. Natagumo (Rui's Mountain)
+
+<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/844a0220-0fa5-49ec-b8b3-1317ce268aca" />
 
 
 
