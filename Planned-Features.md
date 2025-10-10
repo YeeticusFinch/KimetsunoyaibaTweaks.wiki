@@ -10,13 +10,6 @@
   - Shadow Breathing
   - ...
 
-## Biome Fixes
-
-Add in the missing biomes
-
-- Mugen Train Biome
-- Rui's Mountain
-
 ## Spawn Mechanics
 
 One of the most common complaints that the KimetsunoYaiba mod has is the crazy spawn rates of some of these characters
