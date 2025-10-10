@@ -14,6 +14,8 @@
 
 ## Orca's KimetsunoYaiba Mod analysis
 
+[Kny Biomes](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/KnY-Biomes.md)
+
 [KnY Potion Effects Reference](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/KnY-Potion-Effects.md)
 
 [Breathing Forms Analysis](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/KnY-Breathing-Forms.md)
