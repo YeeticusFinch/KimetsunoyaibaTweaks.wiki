@@ -1,6 +1,6 @@
 # KimetsunoYaiba Tweaks and Additions mod
 
-Welcome to the KimetsunoyaibaTweaks wiki!
+Welcome to the KimetsunoyaibaTweaks wiki! This wiki also includes my findings and analysis of Orca's KimetsunoYaiba mod (through decompiling and digging through the source files, and a lot of guesswork with reflection).
 
 ## Download
 
