@@ -18,6 +18,10 @@ Here is a list of bugs in my KimetsunoYaiba Tweaks and Additions mod.
 - Cooldowns are always the same, they don't change like they do in orca's mod
   - In Orca's mod, all cooldowns are 1 second long in creative mode
   - Certain potion effects and achievements affect the cooldown times (ie. `cool_time` effect)
+- Frost Breathing 5th Form Frostbite Gale goes through walls and goes through blocks
+- Frost Breathing 6th Form Polar Point doesn't throw the sword properly
+  - Sometimes it throws an iron sword instead of the nichirin sword
+  - The sword never leaves the user's hand
 
 ## Gun Displays
 - The custom animations for holding guns are messed up
