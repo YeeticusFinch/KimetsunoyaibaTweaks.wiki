@@ -8,6 +8,8 @@
 
 [I want glowing particles](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/I-want-glowing-particles)
 
+[Ddeveloper's Guide](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/api-usage-guide.md)
+
 ## Custom Breathing Forms
 
 [Ice Forms](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/ICE_FORMS.md)
