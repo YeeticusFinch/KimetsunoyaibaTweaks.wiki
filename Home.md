@@ -8,6 +8,10 @@ To download this mod, please check https://modrinth.com/mod/kimetsunoyaiba-tweak
 
 [This mod is also on CurseForge](https://www.curseforge.com/minecraft/mc-mods/kimetsunoyaiba-tweaks), but it won't be as up to date on CurseForge since I don't have a premium account (it imposes an upload delay).
 
+## Contact
+
+Join us on our [discord server](https://discord.gg/W8K962vQFT)!
+
 ## Project Overview
 
 Minecraft Forge 1.20.1 mod that enables synchronized player animations in multiplayer, featuring a breathing technique system for custom nichirin swords.
