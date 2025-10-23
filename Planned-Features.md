@@ -1,5 +1,10 @@
 # KimetsunoYaiba Tweaks and Additions Planned Features
 
+## Biome Fixes
+
+- While the missing biomes are spawning again
+- Scarlet Ore is not spawning in Mt Yoko biome
+
 ## More Breathing Forms
 
 - Stone Breathing Sword (maybe using Slyrien's stone breathing)
