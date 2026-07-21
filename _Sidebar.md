@@ -4,6 +4,8 @@
 
 [Quests](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Quests)
 
+[Demon Alchemy](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Demon-Alchemy)
+
 [Planned Features](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Planned-Features)
 
 [Known Bugs](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Known-Bugs)
