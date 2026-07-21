@@ -2,6 +2,8 @@
 
 [Home](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki)
 
+[Quests](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Quests)
+
 [Planned Features](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Planned-Features)
 
 [Known Bugs](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Known-Bugs)
