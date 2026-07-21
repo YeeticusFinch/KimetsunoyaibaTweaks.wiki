@@ -76,7 +76,7 @@ Villagers are usually the easiest to come by. For a lot of these quests, it is r
 
 _Recommended equipment: A weapon for killing villagers._
 
-Kill and eat 10 civilian.
+Kill and eat 10 civilians.
 
 Killing a civilian drops the civilian as a food item, and you can eat them.
 
