@@ -55,5 +55,57 @@ Once the swamp demons are dead, return to Kazumi and give him Satoko's bow.
 
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
+THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
+
+---
+
 ## Permanence (demons)
 
+A lot of these demon quests require civilian entities. 
+
+Here's what is considered a civilian entity:
+- Villagers
+- Swordsmiths
+- Kakushi
+- Other miscellaneous human entities from demon slayer like the grandma and the chef and the Kanawo buyers
+- Players that aren't demon slayers (haven't passed final selection) and that aren't demons
+
+Villagers are usually the easiest to come by. For a lot of these quests, it is recommended to set up a villager farm, for you'll need to kill a lot of humans.
+
+### Stage 1: First Taste of Blood
+
+_Recommended equipment: A weapon for killing villagers._
+
+Kill and eat 10 civilian.
+
+Killing a civilian drops the civilian as a food item, and you can eat them.
+
+In the meditation menu (sitting on a cushion), it will show you how many humans you have eaten, eating humans can be used to level up your skills.
+
+
+### Stage 2: Hunger Unending
+
+_Recommended equipment: Beds, maybe a basic villager breeder_
+
+Kill and eat 10 civilians in their sleep without being detected.
+
+Left clicking on a civilian that is sleeping in a bed (like a player or a villager) will kill them instantly.
+
+(Technically it just does a lot of damage, like 40 damage or so, so if it's a high level player with a lot of health and armor then they might be able to survive. But any villager will be instantly killed)
+
+
+### Stage 3: Slayer's Blood
+
+_Recommended equipment: Diamond armor, tools for transporting mobs (leads, minecarts, rails, boats, maybe a shovel and some blocks...)_
+
+At this point you will receive an Orochi familiar (the black snake). Right click on the Orochi to get your quest directions. Shift + Right Click on the Orochi to wear the Orochi around your neck. Shift + Right Click on an empty spot on the ground to place the Orochi back on the ground. While you are wearing your Orochi around your neck, he cannot take damage. Also, if your Orochi dies, be sure to collect his scales, as they can be used in Demon Alchemy to create an Orochi Tonic to summon the Orochi again.
+
+Travel to the dungeon where a Lower Moon demon resides. Speak with Kamanue (lower 6).
+
+Enter a village and seek out the noob demon slayers (the ones with the funny running animation).
+
+Bring the demon slayer down to 5 HP (the sword will break), and then bring the demon slayer back to the Kamanue in the dungeon.
+
+Defeat the demon slayer in front of Kamanue.
+
+THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
