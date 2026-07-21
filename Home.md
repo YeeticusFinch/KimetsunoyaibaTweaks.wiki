@@ -14,12 +14,46 @@ Join us on our [discord server](https://discord.gg/W8K962vQFT)!
 
 ## Project Overview
 
-Minecraft Forge 1.20.1 mod that enables synchronized player animations in multiplayer, featuring a breathing technique system for custom nichirin swords.
+Minecraft Forge 1.20.1 mod that enhances the [Kimetsu no Yaiba mod](https://www.curseforge.com/minecraft/mc-mods/kimetsunoyaiba) with multiplayer features, visual effects, breathing style enhancements, a custom blood demon art builder, a new quest system, and some new locations too.
 
 - **Mod ID**: `kimetsunoyaibamultiplayer`  (I might change this)
 - **Minecraft**: 1.20.1 | **Forge**: 47.4.0 | **Java**: 17
 
 ## Features
+
+### Quest System
+
+This mod adds a new quest system for players in 4 different tracks: demon slayers, demons, kakushi, and swordsmiths. 
+
+See the [Quests Wiki](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Quests) for up-to-date information on the quest system. The quests are still in early beta.
+
+### Meditation Menu
+
+To access the meditation menu, right click a cushion to sit on it, and then click the meditate button.
+
+The meditation menu gives you access to stats (your current rank, how many kills...), navigation (selecting your waypoint, you can set it to navigate to a quest or a location, good for finding structures), and skills (essential for demons).
+
+### Custom Blood Demon Art Builder
+
+The Custom Blood Demon Art Builder is accessed in the Skills tab in the Meditation Menu (access it by sitting on a cushion).
+
+You can select your eyes, and you can select a color and particles for your custom blood demon art. As you level up, you will unlock more slots for forms for your blood demon art.
+
+Each form is a list of moves. First form can only have one move, second form can have up to two moves, third form can have up to three moves...
+
+There are some basic moves that every demon player starts with (like punch and front flip). To unlock more moves, use Demon Alchemy to make Catalysts. 
+
+### CustomNPC Support
+
+This mod offers basic support for Custom NPCs to use nichirin swords and breathing forms.
+
+### Animation Synchronization
+- **Multiplayer Animation Support**: Makes PlayerAnimator animations visible to all players in multiplayer
+- Detects when a player starts/stops an animation
+- Sends animation data (player, animation name, looping flag) to the server
+- Server rebroadcasts animations to all nearby clients
+- Uses MobPlayerAnimator to display animations on other players
+- Works in both **LAN** and **dedicated servers**
 
 ### Sword Displays
 <img width="243" height="235" alt="Sword on the hip" src="https://github.com/user-attachments/assets/6332667f-5624-4776-af78-43f3a962c63a" />
@@ -42,8 +76,6 @@ Your currently-selected breathing form will be displayed in the corner of your s
 
 <img width="800" height="509" alt="image" src="https://github.com/user-attachments/assets/830df09c-5480-4df9-bf67-cd7812824528" />
 
-
-
 ### Kasugai Crow modifications
 <img width="381" height="217" alt="Crow flying through th sky" src="https://github.com/user-attachments/assets/57d0274f-d222-4c05-8ca1-1e7449381d23" />
 
@@ -57,6 +89,22 @@ Your currently-selected breathing form will be displayed in the corner of your s
 <img width="256" height="137" alt="Crow waypoints" src="https://github.com/user-attachments/assets/2c1460d7-72aa-492e-8379-4a74d4584f0c" />
 
 - When you right click a crow, it will show a visual waypoint, along with an arrow pointing towards it
+
+### Quest Familiars
+- Quest markers
+- Enhanced Kasugai crow
+- Nakime Eye familiar (for demons)
+- Orochi familiar (for demons)
+
+### Enhanced Breathing Styles
+- Animated whip sword for love breathing
+- Better dual wielding for beast breathing
+- Revamped mist breathing
+
+### Demon Slayer Locations (requires KnY Worlds addon)
+- Swordsmith Village
+- Final Selection Mountain
+- Improved Infinity Castle
 
 
 ### Multiplayer Animation Sync
@@ -72,36 +120,6 @@ I have fixed that! This was actually the original purpose of this mod, every oth
 - When it detects an animation on the client, it will send out a network packet
 - The server will relay that same packet to the rest of the clients on the server
 - Clients that receive this packet will use the mob-player-animator mod to apply that animatoin on other players
-
-
-### New Breathing Techniques
-
-#### Ice Breathing
-
-#### Frost Breathing
-
-Frost Hashira's 7th form of frost breathing turns your sword golden
-
-<img width="344" height="280" alt="Frost Breathing 7th Form's Golden Sword" src="https://github.com/user-attachments/assets/93b48232-1e0e-4aad-b0ea-47302779c677" />
-<img width="400" height="280" alt="2025-10-10_13 07 45" src="https://github.com/user-attachments/assets/f677aaa8-8059-435c-b1cb-8b72d8d866f5" />
-
-### Biome Spawning Fixes
-
-I have fixed the issue where some of the biomes aren't spawning in 1.20.1
-
-Here is Mt. Yoko (the mountain with the ores):
-
-<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/6e093cf6-af30-4c7d-8fc4-47d99cdb3d3c" />
-
-Here is Mt. Sagiri (the mountain that Tanjiro and Urokodaki are from):
-
-<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/5de21b6f-5b71-42c3-8c00-41365c7e0071" />
-
-Here is Mt. Natagumo (Rui's Mountain)
-
-<img width="515" height="265" alt="image" src="https://github.com/user-attachments/assets/844a0220-0fa5-49ec-b8b3-1317ce268aca" />
-
-
 
 ## Dependencies
 
@@ -119,12 +137,44 @@ This is a list of dependencies required for this add-on mod to work to it's full
 This mod provides optional support for other mods, here is a list of mods that I have added optional support for:
 
 - [ShoulderSurfingReloaded](https://modrinth.com/mod/shoulder-surfing-reloaded)
+- [Shimmer](https://modrinth.com/mod/shimmer!)
+- [CustomNPCs](https://modrinth.com/mod/customnpcs-unofficial)
+- [GravityAPI](https://www.curseforge.com/minecraft/mc-mods/gravity-api-forge) (this one is required if you want sideways gravity in the new Infinity Castle)
+- [OmniMobs](https://modrinth.com/mod/omni-mobs)
+- [Spawn-Egg-Information](https://modrinth.com/mod/spawn-egg-information)
+- [Kimetsu 4k](https://www.curseforge.com/minecraft/mc-mods/kimetsu-no-yaiba-k-addon) (this one is a little unstable)
+
+### Shader Support
+
+Shaders are somewhat supported, the new emissive particles and textures will show up as emissive for certain shaders (like Exposa 5)
+
+Infinity Castle will look weird in most shaders
+
+The Spatial Awareness effect and Vermillion Eye effect won't render correctly with shaders.
+
+
+### Known Incompatibilities
+
+Terrain generation mods that actually change how terrain is generated or how structures are placed
+- ie. Terralith
+- It will still work, but certain features will be disabled (structure placements like the Toril Gate)
+
+Jujutsu Craft is unstable with Kimetsunoyaiba (most users experience crashes, while some claim it works fine)
+
+Slytharian No Kaiba mod breaks breathing style variations and has some clashing features (like the story quests)
+
+Some users have reported incompatibilities with Optifine
 
 
 ## Test Commands
 
 - `/testanim` - Server-side animation sync test (plays the provided animation on all players)
 - `/testanimc` - Client-side animation test (local playback + server sync)
+- `/execute in kny_worlds:infinity_castle run tp @s ~ ~ ~` - enter the new infinity castle
+- `/meditation` - Opens the meditation menu without needing a cushion
+- `/oreselect` - Opens the ore selection menu based on your current breathing style attached to your player NBT
+- `/trainingsword` - Turns your sword into a training sword (the one you are holding in your hand)
+- `/finalselection complete` - Skips final selection entirely and immediately makes you a demon slayer (run this before even starting final selection, like before you even enter the Toril Gate)
 
 ## Contact
 
@@ -133,3 +183,5 @@ Don't hesitate to reach out for questions or support regarding this mod
 Discord: `clfrca`
 
 Email: `carlfromca@gmail.com`
+
+Join us on our [discord server](https://discord.gg/W8K962vQFT)!
