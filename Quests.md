@@ -51,7 +51,7 @@ Once you get Satoko's bow, exit the Swamp Domain and kill all Swamp Demons in th
 Once the swamp demons are dead, return to Kazumi and give him Satoko's bow.
 
 
-### Tamayo House
+### Mission No.2: Tamayo House
 
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
