@@ -27,7 +27,7 @@ Unidentified extracts can be identified using the microscope.
 
 ## Microscope
 
-![Microscope inventory GUI](https://cdn.modrinth.com/data/V9zKCHrx/images/2bd01a61d6d75dcb40d34aa68818d6ddc8a4c97c.png)
+<img src="https://cdn.modrinth.com/data/V9zKCHrx/images/2bd01a61d6d75dcb40d34aa68818d6ddc8a4c97c.png" alt="Microscope inventory GUI" width="49%" />
 
 _The Microscope can be used to identify unidentified ingredients. The Microscope requires an Amethyst Lens, which has durability that gets expended on every microscope use. The Microscope identifies an item, introducing some randomness._
 
@@ -46,7 +46,7 @@ Possible yields:
 
 ## Vial Rack
 
-![Vial Rack block](https://cdn.modrinth.com/data/V9zKCHrx/images/edec9ba0722871ab819b40e4cec2258d5f1743fc.png)
+<img src="https://cdn.modrinth.com/data/V9zKCHrx/images/edec9ba0722871ab819b40e4cec2258d5f1743fc.png" alt="Vial Rack block" width="49%" />
 
 The vial rack can be used to hold up to 5 vials. Vial racks are containers that can be carried in your inventory and also placed on the ground (similar to a shulker box). You can place up to 3 vial racks on the same block.
 
