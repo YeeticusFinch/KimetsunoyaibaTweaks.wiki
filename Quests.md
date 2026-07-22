@@ -80,6 +80,8 @@ The easiest way is through demon proposition:
 
 ![Daki offers you demonhood](https://cdn.modrinth.com/data/V9zKCHrx/images/0ebb9c129ceaeb0a6fa80c993490c792d732fd8e.png)
 
+![Daki offers a player demonhood, third person screenshot](https://cdn.modrinth.com/data/V9zKCHrx/images/ff1021d9fe6c8a6d9f9c97986b758a04ed906eeb.png)
+
 Demon proposition is where you get defeated by a kizuki demon and the kizuki offers you the chance of becoming a demon.
 
 The other way is through consuming muzan blood (which is hard to come by, because tweaks mod disables the muzan blood item drop from muzan ore and from regular demons, you can only get muzan blood by killing kizuki demons and by completing demon quests).
