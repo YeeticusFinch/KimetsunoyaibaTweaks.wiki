@@ -78,9 +78,10 @@ There are two ways of becoming a demon.
 
 The easiest way is through demon proposition:
 
-![Daki offers you demonhood](https://cdn.modrinth.com/data/V9zKCHrx/images/0ebb9c129ceaeb0a6fa80c993490c792d732fd8e.png)
-
-![Daki offers a player demonhood, third person screenshot](https://cdn.modrinth.com/data/V9zKCHrx/images/ff1021d9fe6c8a6d9f9c97986b758a04ed906eeb.png)
+<p float="left">
+  <img src="https://cdn.modrinth.com/data/V9zKCHrx/images/0ebb9c129ceaeb0a6fa80c993490c792d732fd8e.png" alt="Daki offers you demonhood" width="49%" />
+  <img src="https://cdn.modrinth.com/data/V9zKCHrx/images/ff1021d9fe6c8a6d9f9c97986b758a04ed906eeb.png" alt="Daki offers a player demonhood, third person screenshot" width="49%" />
+</p>
 
 Demon proposition is where you get defeated by a kizuki demon and the kizuki offers you the chance of becoming a demon.
 
