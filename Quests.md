@@ -72,6 +72,24 @@ Here's what is considered a civilian entity:
 
 Villagers are usually the easiest to come by. For a lot of these quests, it is recommended to set up a villager farm, for you'll need to kill a lot of humans.
 
+### Becoming a Demon
+
+There are two ways of becoming a demon.
+
+The easiest way is through demon proposition:
+
+![Daki offers you demonhood](https://cdn.modrinth.com/data/V9zKCHrx/images/0ebb9c129ceaeb0a6fa80c993490c792d732fd8e.png)
+
+Demon proposition is where you get defeated by a kizuki demon and the kizuki offers you the chance of becoming a demon.
+
+The other way is through consuming muzan blood (which is hard to come by, because tweaks mod disables the muzan blood item drop from muzan ore and from regular demons, you can only get muzan blood by killing kizuki demons and by completing demon quests).
+
+Once you enter demon transformation, the demon transformation will last a few seconds to a few minutes. This time is random, and it scales up depending on your demon slayer level. So if you are a high level demon slayer, then it can take up to 45 minutes to transform into a demon.
+
+Consuming more blood during demon transformation won't speed up the transformation process, it will just mean that you will become a more powerful demon by the time the transformation finishes. 
+
+Dying during demon transformation will cancel the transformation.
+
 ### Stage 1: First Taste of Blood
 
 _Recommended equipment: A weapon for killing villagers._
