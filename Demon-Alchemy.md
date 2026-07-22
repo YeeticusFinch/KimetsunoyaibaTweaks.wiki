@@ -1,5 +1,7 @@
 # Demon Alchemy
 
+![Muzan standing at his alchemy table in the Infinity Castle](https://cdn.modrinth.com/data/V9zKCHrx/images/24aff6f909864675119d57303ee9445fbc98bda1.png)
+
 _[Click here to see the Design Document for Demon Alchemy](https://docs.google.com/document/d/1XP5_SyI4byudRothzNIqim557jfHD3AL2RnSybCOtb8/edit?usp=sharing)_
 
 ^^ That design document also shows all the recipes.
@@ -25,6 +27,8 @@ Unidentified extracts can be identified using the microscope.
 
 ## Microscope
 
+![Microscope inventory GUI](https://cdn.modrinth.com/data/V9zKCHrx/images/2bd01a61d6d75dcb40d34aa68818d6ddc8a4c97c.png)
+
 _The Microscope can be used to identify unidentified ingredients. The Microscope requires an Amethyst Lens, which has durability that gets expended on every microscope use. The Microscope identifies an item, introducing some randomness._
 
 **Unidentified Human Extract**
@@ -40,6 +44,13 @@ Possible yields:
 * Disease Culture
 * Necrotic Tissue 
 
+## Vial Rack
+
+![Vial Rack block](https://cdn.modrinth.com/data/V9zKCHrx/images/edec9ba0722871ab819b40e4cec2258d5f1743fc.png)
+
+The vial rack can be used to hold up to 5 vials. Vial racks are containers that can be carried in your inventory and also placed on the ground (similar to a shulker box). You can place up to 3 vial racks on the same block.
+
+Vial racks are used for decoration, along with storing your vials more efficiently.
 
 ## Base Vials
 These vials form the basic building blocks of demon alchemy.
