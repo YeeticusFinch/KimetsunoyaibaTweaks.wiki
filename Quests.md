@@ -32,7 +32,7 @@ You will also be given a cushion, allowing you to enter the meditation menu and 
 
 You probably want to get a real sword at this point. So you can return to the overworld by going through the toril gate, and then you can use the meditation menu (sitting on the cushion) and go to navigation and click on Swordsmith Village, and now your crow will navigate you to the nearest Kakushi (right click the crow). Once you get to the Kakushi entity, show him your ore (hold it out in your hand), and follow the instructions to get to the Swordsmith village. Once in the Swordsmith village, you can give your ore to a swordsmith to get a sword for that ore. Return to the Kakushi at the village entrance to leave swordsmith village.
 
-### Mission 1: Kidnapper's Bog
+### Mission 1: Kidnapper's Bog (Swmap Demon)
 
 _Recommended equipment: Nichirin Sword, demon slayer armor, water breathing potion_
 
@@ -51,7 +51,7 @@ Once you get Satoko's bow, exit the Swamp Domain and kill all Swamp Demons in th
 Once the swamp demons are dead, return to Kazumi and give him Satoko's bow.
 
 
-### Mission No.2: Tamayo House
+### Mission No.2: Asakusa (Tamayo House)
 
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
@@ -127,3 +127,15 @@ Bring the demon slayer down to 5 HP (the sword will break), and then bring the d
 Defeat the demon slayer in front of Kamanue.
 
 THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
+
+---
+
+## Veil
+
+The main story quest for kakushi, focuses on supporting demon slayers and swordsmiths.
+
+---
+
+## Temper
+
+The main story quest for swordsmiths, focuses on crafting nichirin swords, collecting resources, and managing and maintaining the swordsmith village.
