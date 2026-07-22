@@ -134,8 +134,12 @@ THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
 
 The main story quest for kakushi, focuses on supporting demon slayers and swordsmiths.
 
+THERE ARE NO QUESTS FOR THIS YET, THIS IS STILL WORK IN PROGRESS
+
 ---
 
 ## Temper
 
 The main story quest for swordsmiths, focuses on crafting nichirin swords, collecting resources, and managing and maintaining the swordsmith village.
+
+THERE ARE NO QUESTS FOR THIS YET, THIS IS STILL WORK IN PROGRESS
