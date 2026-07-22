@@ -34,7 +34,7 @@ Possible yields:
 * Bone Marrow
 * Neural Tissue
 
-**Unidentified Rotten Extract **
+**Unidentified Rotten Extract**
 Possible yields: 
 * Putrid Extract
 * Disease Culture
