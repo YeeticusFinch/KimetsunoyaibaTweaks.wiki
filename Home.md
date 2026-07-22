@@ -126,6 +126,7 @@ I have fixed that! This was actually the original purpose of this mod, every oth
 This is a list of dependencies required for this add-on mod to work to it's full effect, all of these dependencies are also required for the KimetsunoYaiba mod, so this add-on doesn't require any additional dependencies.
 
 - [KimetsunoYaiba](https://modrinth.com/mod/orca-kimetsu-no-yaiba)
+- [KnY Worlds](https://modrinth.com/mod/kny-worlds)
 - [playeranimator](https://modrinth.com/mod/playeranimator)
 - [mobplayeranimator](https://modrinth.com/mod/mob-player-animator)
 - [geckolib](https://modrinth.com/mod/geckolib)
