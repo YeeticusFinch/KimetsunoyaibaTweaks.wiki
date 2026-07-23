@@ -144,6 +144,7 @@ This mod provides optional support for other mods, here is a list of mods that I
 - [GravityAPI](https://www.curseforge.com/minecraft/mc-mods/gravity-api-forge) (this one is required if you want sideways gravity in the new Infinity Castle)
 - [OmniMobs](https://modrinth.com/mod/omni-mobs)
 - [Spawn-Egg-Information](https://modrinth.com/mod/spawn-egg-information)
+- [RPG-Hud](https://modrinth.com/mod/rpg-hud)
 - [Kimetsu 4k](https://www.curseforge.com/minecraft/mc-mods/kimetsu-no-yaiba-k-addon) (this one is a little unstable)
 
 ### Shader Support
