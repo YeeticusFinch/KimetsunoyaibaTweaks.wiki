@@ -36,6 +36,8 @@ Encase - _Generate a building around a target to trap them, or generate a buildi
 
 Summon - _Place a mugen door that summons demons, and gives demon players the option to teleport here (maybe the player one will be separate and allow you to choose which player(s) to send the tpa invite to)_
 
+Door Trap - _Place mugen doors under nearby enemies, if in the overworld this will transport them to the Infinity Castle, if in the Infinity Castle then this will transport them to a structure or biome or saved location of your choice. This trap is avoidable, the targets have a couple seconds to move away_
+
 
 ## Nakime Interactions for Demon Players
 
