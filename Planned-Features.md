@@ -4,6 +4,25 @@
 
 The new Nakime BDA will provide the ultimate navigation control toolset, allowing you to spy on locations using eye familiars, use and manage saved warp locations for all demon players, and facilitate transportation through the Infinity Castle.
 
+**The two types of doors**
+
+Temporary Door
+- Temporary doors spawn with a set destination, and they disappear 5 seconds after being used
+- This one spawns randomly in buildings inside the Infinity Castle (with the destination set to the corresponding location in the overworld)
+- Going through a temporary door will cause it to disappear 5 seconds later
+  - If you go through a temporary door in the Infinity Castle, another one can spawn randomly within 8 chunks, if no other doors are within 50 blocks of that location
+- Temporary Doors can also spawn in the overworld when a demon player selects the Infinity Castle waypoint in their navigation menu (this only happens if there are no infinity castle doors within 8 chunks of the demon player when they select the Infinity Castle waypoint)
+- When a player shift right clicks the eye familiar to teleport somewhere, it will spawn a temporary door to teleport to that destination
+- The Door Trap BDA ability uses temporary doors too
+
+Permanent Door
+- This acts as a saved location to teleport to
+- Permanent Doors do not disappear, but they can be destroyed if they take enough damage or if they are exposed to sunlight
+- Temporary doors can be summoned with a permanent door as the destination
+- Kizuki demons can use any permanent door in the infinity castle to transport to a location of their choice
+  - Non-kizuki demons (and non-demons) will just get transported to the last destination that this permanent door was used for
+- In the overworld, permanent doors will just transport to the corresponding location in the Infinity Castle
+
 The new Nakime BDA item will have the following abilities (for players using the Nakime BDA):
 
 **Usable in Infinity Castle Only:**
