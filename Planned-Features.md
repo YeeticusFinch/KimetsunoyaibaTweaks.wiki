@@ -1,61 +1,83 @@
 # KimetsunoYaiba Tweaks and Additions Planned Features
 
-## Biome Fixes
+## Nakime Blood Demon Art Rework
 
-- While the missing biomes are spawning again
-- Scarlet Ore is not spawning in Mt Yoko biome
+The new Nakime BDA will provide the ultimate navigation control toolset, allowing you to spy on locations using eye familiars, use and manage saved warp locations for all demon players, and facilitate transportation through the Infinity Castle.
 
-## More Breathing Forms
+The new Nakime BDA item will have the following abilities (for players using the Nakime BDA):
 
-- Stone Breathing Sword (maybe using Slyrien's stone breathing)
-- Alcohol Breathing
-- Forest Breathing
-- Breathing styles and blood demon arts from the Hashira Swap AU (or something similar)
-  - Impact Breathing (Akaza)
-  - Shadow Breathing
-  - ...
+**Usable in Infinity Castle Only:**
 
-## Spawn Mechanics
+Floating Platform - _Conjure a building beneath your feet, allowing you to float around through the infinity castle_
 
-One of the most common complaints that the KimetsunoYaiba mod has is the crazy spawn rates of some of these characters
-- Kizuki demons and Hashiras are spawning everywhere
-  - It's so easy to accidentally run into Akaza or Kokushibo and get instant-killed (happened to me many times)
-- There are demon slayers everywhere
+Find the Path - _Instantly dig tunnels and generate bridges in the direction you are traveling, creating an easy path_
 
-Here's the solution I propose
+Domikinesis - _Use moving structures to grab and push a target anywhere_
 
-- Completely prevent Demon Slayers and Kizuki demons from spawning naturally
-  - They an still spawn in specific structures and biomes
-  - And 12 Kizuki demons will still spawn in the infinity castle (speaking of which I want to create a way of getting here in survival)
-- Demon spawn rates will be reduced (they will be a bit more like pillagers, where you can find them spawning in certain locations)
-### Demon Slayer Spawning
-- Demon Slayers will spawn like iron golems, so whenever a villager (or a human entity from the KimetsunoYaiba mod, like a Swordsmith) sees a demon, it will have a chance of summoning some Demon Slayers
-- If a human entity spots a 12 kizuki, then there will be a chance of summoning a named Demon Slayer or a Hashira
-### Demon Raids
-- There will be Demon Raids, triggered by the Omen of Kibutsuji effect (maybe you can get this from killing demons)
-  - Whenever you enter a village with the Omen of Kibutsuji (this includes the new villages and some of the structures added by KimetsunoYaiba mod), it will trigger a Demon Raid
-- Demon Raids are waves of demons
-- The last wave will feature a bossfight with one of the 12 Kizukis
-  - The higher the level of Omen of Kibutsuji, the higher the power of the Kizuki
-### Demon Slayer Raids
-- When the player is a demon, they can get Omen of Ubuyashiki potion effect from killing Demon Slayers, or from being spotted by human entities (villagers, swordsmiths...)
-- Omen of Ubuyashiki can trigger a Demon Slayer Raid
-- Demon Slayer Raids will feature waves of Demon Slayers, with a few named Demon Slayers in the later waves, followed by a Hashira bossfight
-  - Or if Omen of Ubuyashiki is a lower level, then the named Demon Slayer is the bossfight
+Fast Travel - _Send a target or yourself to any structure or biome or saved location or demon player_
 
-## Demon Transformation
+Permanent Door - _Place a permanent door on a floor wall or ceiling, this door will save this location, entering this door will allow travel to any other saved location_
 
-When a player is fighting a 12 kizuki demon, and the player gets killed by the 12 kizuki, instead the player will have the choice of not dying and becoming a demon
-- 12 kizuki demons will give the player a chance of becoming a demon, if the player fought well (brought the 12 kizuki under 75% HP) but the player still lost
+Conjure Familiar - _Spawns an eye familiar, if you already have an eye familiar then it just teleports your existing eye familiar to your location_
 
-Demons should have quests too
-- Maybe they will be summoned to the infinity castle and get quests directly from a 12 kizuki or from Muzan
+Distant Eyes - _Remotely control any eye familiar, select an eye familiar to control (it can be your own, or another player's), and see through its eye and control its movement. While controlling an eye familiar, you can use the Dimension Door ability to create portals into and out of the Infinity Castle, you can switch to different eye entities, and you can also teleport yourself to that location_
 
-Dying as a Demon
-- When you die as a demon, it should drop the amount of blood you consumed
-- If you have keep inventory on, then you should keep all your demon power (ie. dying as a demon with keep inventory shouldn't reset your demon progress)
+**Usable Anywhere:**
 
-Demon King System
+Blink - _Drop through a door and appear in another location_
+
+Dimension Door - _Spawn a mugen door on a surface that acts as a portal to the infinity castle_
+
+Slam - _Launch a building at your target for damage and knockback_
+
+Elevate - _Spawn a building beneath your feat to lift you up_
+
+Encase - _Generate a building around a target to trap them, or generate a building around yourself to provide shelter_
+
+Summon - _Place a mugen door that summons demons, and gives demon players the option to teleport here (maybe the player one will be separate and allow you to choose which player(s) to send the tpa invite to)_
+
+
+## Nakime Interactions for Demon Players
+
+This section describes the plan for the new Nakime entity (in addition to being able to use the BDA abilities).
+
+**Unranked Demon Players**
+
+Unranked Demon Players can access the Infinity Castle through the navigation tab in their Meditation Menu.
+
+To access the Infinity Castle, click on "Infinity Castle" in the list of navigation waypoints in the Meditation Menu, and that will point you towards the location of the nearest door to the Infinity Castle.
+
+Once you arrive at that location, a door will open for you, and you can step through to be transported to the Infinity Castle.
+
+In the Infinity Castle, most buildings will have doors that can take demon players back to the overworld. Infinity Castle coordinates correspond to overworld coordinates (maybe in an 8:1 ratio like the nether), so demon players can use the Infinity Castle to navigate the overworld.
+
+If an unranked demon player (or even a non-demon player) steps through a permanent door, it will teleport them to the last destination that this door was used for.
+
+**Ranked Demon Players**
+
+Ranked Demon Players can visit Nakime to get an Eye Familiar. Shift + Right Click the Eye Familiar to summon a Mugen door to take you into the Infinity Castle (shift right clicking the eye familiar in the overworld will give you the option to travel to the infinity castle, or to place a permanent door, which will act as a persistent portal to the infinity castle, so it will basically be asking you if you want this mugen door to persist or to disapear).
+
+When you Shift + Right Click the Eye Familiar while in the Infinity Castle, it will ask you where you want to go. You can select any of your saved locations, any Infinity Castle structures or biomes, or you can elect to save this location (by placing a permanent door here).
+
+Depending on your rank, you get a certain amount of locations you can save (with permanent doors). Lower ranks can only save one location, higher ranks can save more.
+
+Permanent Doors can be destroyed, thus freeing up a save slot for the owner.
+
+Players with the Nakime BDA item can access everybody's saved locations.
+
+Stepping through a permanent door in the Infinity Castle will give you the option to travel to any of your saved locations, any Infinity Castle biome, or any Infinity Castle structure, or to this corresponding location in the overworld.
+
+Stepping through a permanent door in the overworld will immediately take you to this corresponding location in the Infinity Castle.
+
+When you create a permanent door, you'll be asked to assign a name to it.
+
+**Talking to Nakime**
+
+Ranked Kizuki players can talk to Nakime, and request Nakime to search for any structure in the overworld. Nakime will take some time (maybe a few minutes to a few in-game days depending on the structure's rarity) to find that structure, and once she finds it she will notify you, telling you to return to her, and then she will open a door to that requested structure.
+
+Ranked Kizuki players can also talk to Nakime for starting the quest to search for the Swordsmith village. Once the swordsmith village is found, there will be a global announcement that the swordsmith village has been located, and all demon players and all demon slayer players will have the option to join in on the swordsmith village raid. To join, demon players will need to find Nakime in the Infinity Castle, and demon slayer players will need to find a Kakushi.
+
+## Demon King System
 - When a player becomes demon king, then the muzan's blood item should be named after that player instead
 - There should be certain perks
   - Summoning demon raids
@@ -71,20 +93,4 @@ Add more titles for other kinds of Hashiras
 - Enforce only one hashira title
   - A player can choose which Hashira title to claim when they get to Hashira level and have multiple different breathing styles
 
-## Demon Slayer Progression
-
-This one is a bit of a stretch, I don't know if I will add it
-
-Suggestion: 
-There should be a message saying “you didn’t fight the lower moon alone therefore you will not rank up” _withholds achievement with extreme prejudice_
-
-Add a skill tree for selecting new breathing forms when you level up as a Demon Slayer
-
-That way you won't automatically unlock all the breathing forms when you first get your Nichirin Sword.
-
-## Infinity Castle
-
-There should be a way of entering and exiting the infinity castle dimension without using cheats.
-
-Perhaps I can add to the quest system, and add a crow quest that will take you to the infinity castle. Or perhaps Muzan can summon demon players to the infinity castle to give them orders (especially if they have a kizuki rank). Also, it would be cool if there was a blood demon art that could open portals to the infinity castle. Or perhaps if the player becomes a demon king, they can travel to and from the infinity castle at will.
 
