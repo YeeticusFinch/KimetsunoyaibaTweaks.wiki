@@ -125,9 +125,11 @@ Travel to the dungeon where a Lower Moon demon resides. Speak with Kamanue (lowe
 
 Enter a village and seek out the noob demon slayers (the ones with the funny running animation).
 
-Bring the demon slayer down to 5 HP (the sword will break), and then bring the demon slayer back to the Kamanue in the dungeon.
+Kill a demon slayer and collect the human flesh item.
 
-Defeat the demon slayer in front of Kamanue.
+Bring that human flesh item to Kamanue. Kamanue will take any random demon slayer human flesh item from your inventory and resurrect it as a demonized demon slayer. Therefore, it is recommended to only bring a human flesh item for a demon slayer that you want to fight, so if you want an easy boss fight then bring in your weakest demon slayer human flesh item (and leave the rest in a chest or something), if you want a hard boss fight then bring in your strongest demon slayer human flesh item.
+
+Defeat the demonized demon slayer in front of Kamanue. Demonized Demon Slayers are stronger variants, they do more damage, have more health, and they have regeneration too.
 
 THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
 
