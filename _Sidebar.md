@@ -6,6 +6,10 @@
 
 [Demon Alchemy](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Demon-Alchemy)
 
+[Commands](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/commands.md)
+
+[Config](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/blob/main/docs/config-options.md)
+
 [Planned Features](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Planned-Features)
 
 [Known Bugs](https://github.com/YeeticusFinch/KimetsunoyaibaTweaks/wiki/Known-Bugs)
