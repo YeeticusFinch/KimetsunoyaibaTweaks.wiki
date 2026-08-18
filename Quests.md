@@ -53,6 +53,22 @@ Once the swamp demons are dead, return to Kazumi and give him Satoko's bow.
 
 ### Mission No.2: Asakusa (Tamayo House)
 
+_Recommended equipment: Nichirin Sword, demon slayer armor, feather falling boots (or slow fall potions)_
+
+Navigate to the nearest House Tamayo and wait until night time.
+
+Go inside the house and talk to Tamayo and Yushiro.
+
+After a bit of talking, they will tell you to come into the basement to look at a demon villager.
+
+Afterwards, you'll need to go back upstairs, because demons are approaching.
+
+The wall will explode, and Susumaru and Yahaiba will attack.
+
+You must kill Susumaru and Yahaiba while protecting Tamayo. If Tamayo dies then the quest will fail.
+
+### Mission No.3: Tsuzumi Mansion
+
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
 THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
@@ -148,3 +164,15 @@ THERE ARE NO QUESTS FOR THIS YET, THIS IS STILL WORK IN PROGRESS
 The main story quest for swordsmiths, focuses on crafting nichirin swords, collecting resources, and managing and maintaining the swordsmith village.
 
 THERE ARE NO QUESTS FOR THIS YET, THIS IS STILL WORK IN PROGRESS
+
+---
+
+## Sidequests
+
+### Doctor's Request (demon slayers)
+
+_Unlocked through doing the Asakusa quest (talking to Tamayo)_
+
+Retrieve 5 Muzan blood and bring it back to Tamayo.
+
+WORK IN PROGRESS
