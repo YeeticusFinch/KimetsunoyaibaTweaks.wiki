@@ -67,7 +67,11 @@ The wall will explode, and Susumaru and Yahaiba will attack.
 
 You must kill Susumaru and Yahaiba while protecting Tamayo. If Tamayo dies then the quest will fail.
 
-### Mission No.3: Tsuzumi Mansion
+### Mission No.3: Tsuzumi Mansion (WIP)
+
+_Recommended equipment: Nichirin Sword, demon slayer armor_
+
+Navigate to the nearest Tsuzumi Mansion. Talk to Teruko and Shoichi.
 
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
@@ -174,5 +178,7 @@ THERE ARE NO QUESTS FOR THIS YET, THIS IS STILL WORK IN PROGRESS
 _Unlocked through doing the Asakusa quest (talking to Tamayo)_
 
 Retrieve 5 Muzan blood and bring it back to Tamayo.
+
+Reward: Chachamaru familiar (the cat with the Yushiro talisman, alternate quest entity familiar)
 
 WORK IN PROGRESS
