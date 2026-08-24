@@ -73,6 +73,8 @@ _Recommended equipment: Nichirin Sword, demon slayer armor_
 
 Navigate to the nearest Tsuzumi Mansion. Talk to Teruko and Shoichi.
 
+Enter the Tsuzumi Mansion and defeat Kyogai.
+
 This quest is still work in progress, it's not implemented yet. This quest does not work, and there are no quests after this point yet... I'm still working on it
 
 THERE ARE NO QUESTS AFTER THIS YET, EVERYHING AFTER IS WIP
