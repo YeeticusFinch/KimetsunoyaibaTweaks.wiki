@@ -32,7 +32,7 @@ You will also be given a cushion, allowing you to enter the meditation menu and 
 
 You probably want to get a real sword at this point. So you can return to the overworld by going through the toril gate, and then you can use the meditation menu (sitting on the cushion) and go to navigation and click on Swordsmith Village, and now your crow will navigate you to the nearest Kakushi (right click the crow). Once you get to the Kakushi entity, show him your ore (hold it out in your hand), and follow the instructions to get to the Swordsmith village. Once in the Swordsmith village, you can give your ore to a swordsmith to get a sword for that ore. Return to the Kakushi at the village entrance to leave swordsmith village.
 
-### Mission 1: Kidnapper's Bog (Swmap Demon)
+### Mission 1: Kidnapper's Bog (Swamp Demon)
 
 _Recommended equipment: Nichirin Sword, demon slayer armor, water breathing potion_
 
