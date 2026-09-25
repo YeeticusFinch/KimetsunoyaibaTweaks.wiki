@@ -2,7 +2,7 @@
 
 If you are wondering how I got my particles to look so bright and glowy in my screenshots, I'm using the Shimmer mod.
 
-You can download the Shimmer Mod here: https://modrinth.com/mod/shimmer!
+You can download the Shimmer Mod here: [Shimmer!](https://modrinth.com/mod/shimmer!)
 
 This mod does require quite a bit of manual configuration.
 
