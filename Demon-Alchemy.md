@@ -10,6 +10,9 @@ You can also get the recipes with JEI (just enough items mod).
 
 It is highly recommended to use JEI for this, else the recipes get quite confusing and you can get lost.
 
+## Sunlight Immunity Tutorial
+
+[https://youtu.be/PhUjwjfgqLA?si=xcZViu199lKblAld](https://youtu.be/PhUjwjfgqLA?si=xcZViu199lKblAld)
 
 ## Alchemy Table
 
